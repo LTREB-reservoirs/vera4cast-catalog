@@ -11,22 +11,7 @@
     {
       "rel": "item",
       "type": "application/json",
-      "href": "./models/EDM.json"
-    },
-    {
-      "rel": "item",
-      "type": "application/json",
-      "href": "./models/arima_no_covariate.json"
-    },
-    {
-      "rel": "item",
-      "type": "application/json",
-      "href": "./models/flareSimstrat.json"
-    },
-    {
-      "rel": "item",
-      "type": "application/json",
-      "href": "./models/tmwb_inflow.json"
+      "href": "./models/ETS.json"
     },
     {
       "rel": "item",
@@ -41,12 +26,27 @@
     {
       "rel": "item",
       "type": "application/json",
-      "href": "./models/ETS.json"
+      "href": "./models/flareSimstrat.json"
     },
     {
       "rel": "item",
       "type": "application/json",
       "href": "./models/inflow_gefsClimAED.json"
+    },
+    {
+      "rel": "item",
+      "type": "application/json",
+      "href": "./models/tmwb_inflow.json"
+    },
+    {
+      "rel": "item",
+      "type": "application/json",
+      "href": "./models/EDM.json"
+    },
+    {
+      "rel": "item",
+      "type": "application/json",
+      "href": "./models/arima_no_covariate.json"
     },
     {
       "rel": "item",
@@ -81,7 +81,7 @@
     {
       "rel": "item",
       "type": "application/json",
-      "href": "./models/asl.ets.json"
+      "href": "./models/asl.climate.window.json"
     },
     {
       "rel": "item",
@@ -96,16 +96,6 @@
     {
       "rel": "item",
       "type": "application/json",
-      "href": "./models/historic_mean.json"
-    },
-    {
-      "rel": "item",
-      "type": "application/json",
-      "href": "./models/persistenceRW.json"
-    },
-    {
-      "rel": "item",
-      "type": "application/json",
       "href": "./models/asl.met.lm.json"
     },
     {
@@ -116,7 +106,27 @@
     {
       "rel": "item",
       "type": "application/json",
-      "href": "./models/asl.climate.window.json"
+      "href": "./models/asl.ets.json"
+    },
+    {
+      "rel": "item",
+      "type": "application/json",
+      "href": "./models/historic_mean.json"
+    },
+    {
+      "rel": "item",
+      "type": "application/json",
+      "href": "./models/persistenceRW.json"
+    },
+    {
+      "rel": "item",
+      "type": "application/json",
+      "href": "./models/asl.tbats.json"
+    },
+    {
+      "rel": "item",
+      "type": "application/json",
+      "href": "./models/fableNNETAR.json"
     },
     {
       "rel": "item",
@@ -132,16 +142,6 @@
       "rel": "item",
       "type": "application/json",
       "href": "./models/asl.temp.lm.json"
-    },
-    {
-      "rel": "item",
-      "type": "application/json",
-      "href": "./models/asl.tbats.json"
-    },
-    {
-      "rel": "item",
-      "type": "application/json",
-      "href": "./models/fableNNETAR.json"
     },
     {
       "rel": "item",
@@ -191,7 +191,7 @@
       "interval": [
         [
           "2023-09-21T00:00:00Z",
-          "2027-01-11T00:00:00Z"
+          "2027-01-12T00:00:00Z"
         ]
       ]
     }
