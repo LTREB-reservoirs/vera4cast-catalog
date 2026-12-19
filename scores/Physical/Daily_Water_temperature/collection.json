@@ -11,27 +11,17 @@
     {
       "rel": "item",
       "type": "application/json",
-      "href": "./models/EDM.json"
-    },
-    {
-      "rel": "item",
-      "type": "application/json",
-      "href": "./models/flareSimstrat.json"
-    },
-    {
-      "rel": "item",
-      "type": "application/json",
       "href": "./models/ETS.json"
     },
     {
       "rel": "item",
       "type": "application/json",
-      "href": "./models/chronos2.json"
+      "href": "./models/fableNNETAR_focal.json"
     },
     {
       "rel": "item",
       "type": "application/json",
-      "href": "./models/fableNNETAR_focal.json"
+      "href": "./models/flareSimstrat.json"
     },
     {
       "rel": "item",
@@ -46,12 +36,12 @@
     {
       "rel": "item",
       "type": "application/json",
-      "href": "./models/climatology.json"
+      "href": "./models/EDM.json"
     },
     {
       "rel": "item",
       "type": "application/json",
-      "href": "./models/persistence_constantSD.json"
+      "href": "./models/chronos2.json"
     },
     {
       "rel": "item",
@@ -66,7 +56,17 @@
     {
       "rel": "item",
       "type": "application/json",
+      "href": "./models/climatology.json"
+    },
+    {
+      "rel": "item",
+      "type": "application/json",
       "href": "./models/llm.gemini2.5flash.ccc.json"
+    },
+    {
+      "rel": "item",
+      "type": "application/json",
+      "href": "./models/persistence_constantSD.json"
     },
     {
       "rel": "item",
@@ -96,16 +96,6 @@
     {
       "rel": "item",
       "type": "application/json",
-      "href": "./models/persistenceRW.json"
-    },
-    {
-      "rel": "item",
-      "type": "application/json",
-      "href": "./models/asl.climate.window.json"
-    },
-    {
-      "rel": "item",
-      "type": "application/json",
       "href": "./models/asl.met.lm.json"
     },
     {
@@ -116,12 +106,27 @@
     {
       "rel": "item",
       "type": "application/json",
-      "href": "./models/asl.temp.lm.json"
+      "href": "./models/persistenceRW.json"
+    },
+    {
+      "rel": "item",
+      "type": "application/json",
+      "href": "./models/asl.climate.window.json"
+    },
+    {
+      "rel": "item",
+      "type": "application/json",
+      "href": "./models/fableNNETAR.json"
     },
     {
       "rel": "item",
       "type": "application/json",
       "href": "./models/asl.met.lm.step.json"
+    },
+    {
+      "rel": "item",
+      "type": "application/json",
+      "href": "./models/asl.tbats.json"
     },
     {
       "rel": "item",
@@ -136,12 +141,7 @@
     {
       "rel": "item",
       "type": "application/json",
-      "href": "./models/asl.tbats.json"
-    },
-    {
-      "rel": "item",
-      "type": "application/json",
-      "href": "./models/fableNNETAR.json"
+      "href": "./models/asl.temp.lm.json"
     },
     {
       "rel": "parent",
