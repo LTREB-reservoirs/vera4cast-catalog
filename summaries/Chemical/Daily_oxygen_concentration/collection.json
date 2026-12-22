@@ -11,22 +11,7 @@
     {
       "rel": "item",
       "type": "application/json",
-      "href": "./models/fableNNETAR.json"
-    },
-    {
-      "rel": "item",
-      "type": "application/json",
-      "href": "./models/asl.auto.arima.json"
-    },
-    {
-      "rel": "item",
-      "type": "application/json",
       "href": "./models/asl.met.lm.step.json"
-    },
-    {
-      "rel": "item",
-      "type": "application/json",
-      "href": "./models/asl.temp.lm.json"
     },
     {
       "rel": "item",
@@ -36,12 +21,27 @@
     {
       "rel": "item",
       "type": "application/json",
+      "href": "./models/fableNNETAR.json"
+    },
+    {
+      "rel": "item",
+      "type": "application/json",
       "href": "./models/monthly_mean.json"
     },
     {
       "rel": "item",
       "type": "application/json",
-      "href": "./models/glm_aed_v1.json"
+      "href": "./models/asl.auto.arima.json"
+    },
+    {
+      "rel": "item",
+      "type": "application/json",
+      "href": "./models/asl.temp.lm.json"
+    },
+    {
+      "rel": "item",
+      "type": "application/json",
+      "href": "./models/asl.climate.window.json"
     },
     {
       "rel": "item",
@@ -56,12 +56,7 @@
     {
       "rel": "item",
       "type": "application/json",
-      "href": "./models/asl.climate.window.json"
-    },
-    {
-      "rel": "item",
-      "type": "application/json",
-      "href": "./models/asl.ets.json"
+      "href": "./models/glm_aed_v1.json"
     },
     {
       "rel": "item",
@@ -76,7 +71,7 @@
     {
       "rel": "item",
       "type": "application/json",
-      "href": "./models/climatology.json"
+      "href": "./models/asl.ets.json"
     },
     {
       "rel": "item",
@@ -96,6 +91,16 @@
     {
       "rel": "item",
       "type": "application/json",
+      "href": "./models/climatology.json"
+    },
+    {
+      "rel": "item",
+      "type": "application/json",
+      "href": "./models/tmwb_inflow.json"
+    },
+    {
+      "rel": "item",
+      "type": "application/json",
       "href": "./models/fableNNETAR_focal.json"
     },
     {
@@ -111,17 +116,12 @@
     {
       "rel": "item",
       "type": "application/json",
-      "href": "./models/chronos2.json"
-    },
-    {
-      "rel": "item",
-      "type": "application/json",
       "href": "./models/arima_no_covariate.json"
     },
     {
       "rel": "item",
       "type": "application/json",
-      "href": "./models/tmwb_inflow.json"
+      "href": "./models/chronos2.json"
     },
     {
       "rel": "parent",
@@ -166,7 +166,7 @@
       "interval": [
         [
           "2023-10-14T00:00:00Z",
-          "2027-01-25T00:00:00Z"
+          "2027-01-26T00:00:00Z"
         ]
       ]
     }
